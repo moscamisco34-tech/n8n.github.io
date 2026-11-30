@@ -17,7 +17,9 @@
     },
 
     // Cabeceras extra opcionales. Ojo: todo lo que pongas acá es visible en el navegador.
-    HEADERS: {},
+    HEADERS: {
+  'ngrok-skip-browser-warning': 'true'
+},
     TIMEOUT_MS: 15000,
 
     // Horario de atención (0 = domingo ... 6 = sábado)
