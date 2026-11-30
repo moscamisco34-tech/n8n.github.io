@@ -11,7 +11,7 @@
     ENDPOINTS: {
       reservasListar: 'https://sulfate-proven-clover.ngrok-free.dev/webhook/reservas',  // GET    ?desde=YYYY-MM-DD&hasta=YYYY-MM-DD
       reservasCrear: '',   // POST   { nombre, telefono, servicio, fecha, hora, origen:'panel' }
-      reservasEstado: '',  // PATCH  { id, estado }
+      reservasEstado: 'https://sulfate-proven-clover.ngrok-free.dev/webhook/reservas-estado',  // PATCH  { id, estado }
       disponibilidad: '',  // GET    ?fecha=YYYY-MM-DD   |   ?fecha=YYYY-MM-DD&hora=HH:MM
       servicios: ''        // GET
     },
