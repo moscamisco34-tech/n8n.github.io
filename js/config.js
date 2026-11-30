@@ -10,7 +10,7 @@
     // URLs completas de los Webhooks de n8n (una por operación, porque cada Webhook tiene un solo método HTTP).
     ENDPOINTS: {
       reservasListar: 'https://sulfate-proven-clover.ngrok-free.dev/webhook/reservas',  // GET    ?desde=YYYY-MM-DD&hasta=YYYY-MM-DD
-      reservasCrear: '',   // POST   { nombre, telefono, servicio, fecha, hora, origen:'panel' }
+      reservasCrear: 'https://sulfate-proven-clover.ngrok-free.dev/webhook/reservas-crear',   // POST   { nombre, telefono, servicio, fecha, hora, origen:'panel' }
       reservasEstado: 'https://sulfate-proven-clover.ngrok-free.dev/webhook/reservas-estado',  // PATCH  { id, estado }
       disponibilidad: '',  // GET    ?fecha=YYYY-MM-DD   |   ?fecha=YYYY-MM-DD&hora=HH:MM
       servicios: ''        // GET
