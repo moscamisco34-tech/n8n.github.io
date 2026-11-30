@@ -12,7 +12,7 @@
       reservasListar: 'https://sulfate-proven-clover.ngrok-free.dev/webhook/reservas',  // GET    ?desde=YYYY-MM-DD&hasta=YYYY-MM-DD
       reservasCrear: 'https://sulfate-proven-clover.ngrok-free.dev/webhook/reservas-crear',   // POST   { nombre, telefono, servicio, fecha, hora, origen:'panel' }
       reservasEstado: 'https://sulfate-proven-clover.ngrok-free.dev/webhook/reservas-estado',  // PATCH  { id, estado }
-      disponibilidad: '',  // GET    ?fecha=YYYY-MM-DD   |   ?fecha=YYYY-MM-DD&hora=HH:MM
+      disponibilidad: 'https://sulfate-proven-clover.ngrok-free.dev/webhook/disponibilidad',  // GET    ?fecha=YYYY-MM-DD   |   ?fecha=YYYY-MM-DD&hora=HH:MM
       servicios: 'https://sulfate-proven-clover.ngrok-free.dev/webhook/servicios'        // GET
     },
 
