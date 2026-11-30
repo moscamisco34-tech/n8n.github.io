@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agenda · Barbería</title>
+<link rel="icon" href="assets/icons/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/calendar.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="pole" aria-hidden="true"></div>
+    <div class="brand"><h1 id="brand-name">Barbería</h1><p>Agenda de turnos</p></div>
+    <nav class="nav" aria-label="Principal">
+      <a href="#/dashboard" data-route="dashboard"><svg viewBox="0 0 20 20"><path d="M3 3h6v6H3zM11 3h6v4h-6zM11 9h6v8h-6zM3 11h6v6H3z"/></svg><span>Dashboard</span></a>
+      <a href="#/calendario" data-route="calendario"><svg viewBox="0 0 20 20"><path d="M3 5h14v12H3zM3 9h14M7 3v4M13 3v4"/></svg><span>Calendario</span></a>
+      <a href="#/turnos" data-route="turnos"><svg viewBox="0 0 20 20"><path d="M6 5h11M6 10h11M6 15h11M3 5h.01M3 10h.01M3 15h.01"/></svg><span>Turnos</span></a>
+    </nav>
+    <button class="btn btn-primary side-new" id="btn-new" type="button">Nuevo turno</button>
+    <p class="mode" id="mode"></p>
+  </aside>
+  <main class="main">
+    <header class="top"><h2 id="page-title">Dashboard</h2></header>
+    <div id="banner" class="banner" role="alert" hidden></div>
+    <div id="view"></div>
+  </main>
+</div>
+
+<dialog id="dlg" aria-labelledby="dlg-title">
+  <div class="dlg-head"><h3 class="dlg-title" id="dlg-title"></h3><button type="button" class="icon-btn" id="dlg-x" aria-label="Cerrar">✕</button></div>
+  <div class="dlg-body"></div>
+  <div class="dlg-actions"></div>
+</dialog>
+<dialog id="dlg-confirm" class="small">
+  <div class="dlg-head"><h3 class="dlg-title"></h3></div>
+  <div class="dlg-body"><p class="dlg-msg"></p></div>
+  <div class="dlg-actions"><button type="button" class="btn btn-ghost c-no">Volver</button><button type="button" class="btn c-ok"></button></div>
+</dialog>
+<div id="toasts" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/mock-api.js"></script>
+<script src="js/api.js"></script>
+<script src="js/services.js"></script>
+<script src="js/appointments.js"></script>
+<script src="js/modal.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/list.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
