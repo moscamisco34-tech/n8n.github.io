@@ -28,7 +28,7 @@
     return data;
   }
 
-  const list = (d) => Array.isArray(d) ? d : (d && (d.reservas || d.servicios || d.data || d.items)) || [];
+  const list = (d) => Array.isArray(d) ? d : (d && (d.reservas || d.servicios || d.data || d.items)) || (d && d.id ? [d] : []);
   // Postgres/n8n pueden devolver fecha como ISO y hora como HH:MM:SS: se normaliza el formato.
   const norm = (r) => ({
     id: r.id, nombre: r.nombre || '', telefono: r.telefono || '', servicio: r.servicio || '',
