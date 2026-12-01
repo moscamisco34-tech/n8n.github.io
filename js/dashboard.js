@@ -1,4 +1,3 @@
-
 (function (w) {
   const B = w.Barber, u = B.u, S = B.appts;
 
