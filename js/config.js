@@ -2,7 +2,7 @@
 (function (w) {
   const B = (w.Barber = w.Barber || {});
   B.config = {
-    NOMBRE_LOCAL: 'Barbería',
+    NOMBRE_LOCAL: 'Don Aurelio',
 
     // 'mock' = datos simulados (js/mock-api.js) | 'real' = webhooks de n8n (js/api.js)
     MODE: 'real',
